@@ -1,0 +1,44 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.pyc
+*.pyd
+*.pyo
+*.egg-info/
+.Python
+
+# IDEs and editors
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# Virtual environment
+virtualenv/
+v_env/
+env/
+venv/
+
+# OS-specific files
+.DS_Store
+thumbs.db
+
+# Logs and databases
+*.log
+*.sqlite3
+
+# Temporary files
+*~
+*.bak
+*.swp
+
+# Distribution / packaging
+.Python
+build/
+dist/
+*.egg
+
+# Jupyter Notebook files
+.ipynb_checkpoints
+
+# Tkinter specific
+*.pyg
